@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Langkah Senja — Outdoor Gear untuk Setiap Perjalanan</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <meta name="description" content="Langkah Senja menyediakan peralatan outdoor berkualitas untuk pendakian, camping, dan ekspedisi Anda. Belanja tenda, tas carrier, sleeping bag, dan lebih banyak lagi.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- ====================================================================
+       GOOGLE ANALYTICS (DUMMY / SIMULASI)
+       ID di bawah adalah ID contoh (dummy) untuk keperluan demonstrasi.
+       Pada implementasi nyata, ganti G-XXXXXXXXXX dengan Measurement ID
+       asli dari akun Google Analytics 4 (GA4) milik bisnis.
+       Lihat docs/BUSINESS_OVERVIEW.md bagian "Rencana Analytics" untuk
+       penjelasan metrik yang dipantau (bounce rate, conversion rate, dll).
+  ===================================================================== -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX'); // Dummy Measurement ID — ganti dengan ID asli saat produksi
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__brand">
+        <span class="navbar__brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="32" height="32"><path d="M4 28 L14 12 L20 20 L26 8 L36 28 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="navbar__brand-text">Langkah Senja</span>
+      </a>
+
+      <nav class="navbar__links" id="navbarLinks">
+        <a href="index.html" class="navbar__link is-active">Beranda</a>
+        <a href="katalog.html" class="navbar__link">Katalog</a>
+        <a href="checkout.html" class="navbar__link">Checkout</a>
+        <a href="docs/BUSINESS_OVERVIEW.md" class="navbar__link">Business Overview</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="checkout.html" class="navbar__cart" aria-label="Lihat keranjang belanja">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="navbar__cart-count" id="cartCount">0</span>
+        </a>
+        <button class="navbar__toggle" id="navbarToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__contours" aria-hidden="true">
+      <svg viewBox="0 0 1200 600" preserveAspectRatio="none">
+        <path class="contour" d="M-50,500 Q200,420 400,470 T900,440 T1300,480" />
+        <path class="contour" d="M-50,440 Q250,360 450,410 T950,380 T1300,420" />
+        <path class="contour" d="M-50,380 Q300,300 500,350 T1000,320 T1300,360" />
+      </svg>
+    </div>
+    <div class="container hero__inner">
+      <p class="hero__eyebrow">Koleksi Musim Pendakian 2026</p>
+      <h1 class="hero__title">Setiap jejak punya<br><em>ceritanya sendiri.</em></h1>
+      <p class="hero__subtitle">
+        Peralatan outdoor yang dirancang untuk menemani langkahmu — dari jalur setapak hutan pinus hingga puncak yang menyambut senja.
+      </p>
+      <div class="hero__cta">
+        <a href="katalog.html" class="btn btn--primary">Jelajahi Katalog</a>
+        <a href="#kategori" class="btn btn--ghost">Lihat Kategori</a>
+      </div>
+      <dl class="hero__stats">
+        <div><dt>500+</dt><dd>Pendaki terlayani</dd></div>
+        <div><dt>120+</dt><dd>Produk pilihan</dd></div>
+        <div><dt>4.8/5</dt><dd>Rating pelanggan</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ KATEGORI ============ -->
+  <section class="section" id="kategori">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__eyebrow">Mulai dari sini</p>
+        <h2 class="section__title">Pilih kategori perjalananmu</h2>
+      </div>
+      <div class="category-grid">
+        <a href="katalog.html?kategori=tenda" class="category-card">
+          <svg viewBox="0 0 64 64" width="40" height="40"><path d="M6 50 L32 10 L58 50 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 10 L32 50" stroke="currentColor" stroke-width="2"/></svg>
+          <span>Tenda &amp; Shelter</span>
+        </a>
+        <a href="katalog.html?kategori=tas" class="category-card">
+          <svg viewBox="0 0 64 64" width="40" height="40"><rect x="14" y="20" width="36" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M22 20 v-6a10 10 0 0 1 20 0 v6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          <span>Tas &amp; Carrier</span>
+        </a>
+        <a href="katalog.html?kategori=tidur" class="category-card">
+          <svg viewBox="0 0 64 64" width="40" height="40"><path d="M10 30 Q10 14 26 14 H40 Q54 14 54 30 V50 H10 Z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          <span>Sleeping Gear</span>
+        </a>
+        <a href="katalog.html?kategori=pakaian" class="category-card">
+          <svg viewBox="0 0 64 64" width="40" height="40"><path d="M22 10 L12 18 L18 28 L22 24 V54 H42 V24 L46 28 L52 18 L42 10 Q32 18 22 10 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+          <span>Pakaian Outdoor</span>
+        </a>
+        <a href="katalog.html?kategori=peralatan" class="category-card">
+          <svg viewBox="0 0 64 64" width="40" height="40"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M32 18 V32 L42 38" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <span>Peralatan &amp; Aksesoris</span>
+        </a>
+        <a href="katalog.html?kategori=memasak" class="category-card">
+          <svg viewBox="0 0 64 64" width="40" height="40"><ellipse cx="32" cy="38" rx="20" ry="12" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 38 Q12 50 32 50 Q52 50 52 38" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 26 L20 18 M32 22 L32 14 M44 26 L44 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <span>Memasak &amp; Logistik</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUK UNGGULAN ============ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__eyebrow">Favorit pendaki</p>
+        <h2 class="section__title">Produk unggulan</h2>
+        <a href="katalog.html" class="section__link">Lihat semua produk →</a>
+      </div>
+      <div class="product-grid" id="featuredProducts">
+        <!-- Diisi otomatis oleh JavaScript dari data produk -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NILAI / VALUE PROPOSITION ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="value-grid">
+        <div class="value-card">
+          <svg viewBox="0 0 48 48" width="32" height="32"><path d="M24 4 L40 12 V24 Q40 38 24 44 Q8 38 8 24 V12 Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 24 L22 30 L33 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Gear Teruji Lapangan</h3>
+          <p>Setiap produk diseleksi dari brand yang telah diuji di jalur pendakian asli Indonesia.</p>
+        </div>
+        <div class="value-card">
+          <svg viewBox="0 0 48 48" width="32" height="32"><rect x="6" y="14" width="36" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M6 20 H42" stroke="currentColor" stroke-width="2.2"/></svg>
+          <h3>Pembayaran Aman</h3>
+          <p>Checkout terenkripsi dengan simulasi payment gateway PayPal untuk transaksi yang lancar.</p>
+        </div>
+        <div class="value-card">
+          <svg viewBox="0 0 48 48" width="32" height="32"><path d="M6 32 L6 16 L18 16 L24 10 L42 10 V32 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="38" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="34" cy="38" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+          <h3>Pengiriman ke Seluruh Indonesia</h3>
+          <p>Dari Sabang sampai Merauke — siap diantar ke titik awal pendakianmu.</p>
+        </div>
+        <div class="value-card">
+          <svg viewBox="0 0 48 48" width="32" height="32"><path d="M24 6 C14 6 8 14 8 22 C8 32 24 42 24 42 C24 42 40 32 40 22 C40 14 34 6 24 6 Z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="24" cy="21" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+          <h3>Dukungan Komunitas Lokal</h3>
+          <p>Sebagian hasil penjualan disalurkan untuk program konservasi jalur pendakian.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER / CTA ============ -->
+  <section class="section newsletter">
+    <div class="container newsletter__inner">
+      <div>
+        <h2>Dapatkan info trek &amp; promo terbaru</h2>
+        <p>Bergabung dengan komunitas Langkah Senja.</p>
+      </div>
+      <form class="newsletter__form" id="newsletterForm" novalidate>
+        <input type="email" name="email" id="newsletterEmail" placeholder="nama@email.com" required aria-label="Alamat email">
+        <button type="submit" class="btn btn--primary">Berlangganan</button>
+      </form>
+      <p class="form-feedback" id="newsletterFeedback" role="status"></p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="navbar__brand-text">Langkah Senja</span>
+        <p>melangkah menembus senja dan temukan jati dirimu.</p>
+        <div class="footer__social" aria-label="Media sosial">
+          <a href="#" aria-label="Instagram Langkah Senja">IG</a>
+          <a href="#" aria-label="TikTok Langkah Senja">TT</a>
+          <a href="#" aria-label="YouTube Langkah Senja">YT</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Belanja</h4>
+        <a href="katalog.html">Semua Produk</a>
+        <a href="katalog.html?kategori=tenda">Tenda &amp; Shelter</a>
+        <a href="katalog.html?kategori=tas">Tas &amp; Carrier</a>
+        <a href="checkout.html">Keranjang</a>
+      </div>
+      <div class="footer__col">
+        <h4>Perusahaan</h4>
+        <a href="docs/BUSINESS_OVERVIEW.md">Business Overview</a>
+        <a href="#">Tentang Kami</a>
+        <a href="#">Karier</a>
+        <a href="#">Hubungi Kami</a>
+      </div>
+      <div class="footer__col">
+        <h4>Bantuan</h4>
+        <a href="#">Cara Pemesanan</a>
+        <a href="#">Pengiriman &amp; Retur</a>
+        <a href="#">Kebijakan Privasi</a>
+        <a href="#">Syarat &amp; Ketentuan</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Langkah Senja. Seluruh hak cipta dilindungi.</p>
+      <p>Dibuat dengan HTML, CSS &amp; JavaScript murni.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/product-icons.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

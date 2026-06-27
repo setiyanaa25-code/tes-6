@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk — Langkah Senja</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <meta name="description" content="Jelajahi koleksi lengkap peralatan outdoor Langkah Senja: tenda, tas carrier, sleeping bag, pakaian, dan aksesoris pendakian.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__brand">
+        <span class="navbar__brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="32" height="32"><path d="M4 28 L14 12 L20 20 L26 8 L36 28 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="navbar__brand-text">Langkah Senja</span>
+      </a>
+      <nav class="navbar__links" id="navbarLinks">
+        <a href="index.html" class="navbar__link">Beranda</a>
+        <a href="katalog.html" class="navbar__link is-active">Katalog</a>
+        <a href="checkout.html" class="navbar__link">Checkout</a>
+        <a href="docs/BUSINESS_OVERVIEW.md" class="navbar__link">Business Overview</a>
+      </nav>
+      <div class="navbar__actions">
+        <a href="checkout.html" class="navbar__cart" aria-label="Lihat keranjang belanja">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="navbar__cart-count" id="cartCount">0</span>
+        </a>
+        <button class="navbar__toggle" id="navbarToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ PAGE HEADER ============ -->
+  <section class="page-header">
+    <div class="hero__contours" aria-hidden="true">
+      <svg viewBox="0 0 1200 300" preserveAspectRatio="none">
+        <path class="contour" d="M-50,250 Q200,200 400,230 T900,210 T1300,240" />
+        <path class="contour" d="M-50,210 Q250,160 450,190 T950,170 T1300,200" />
+      </svg>
+    </div>
+    <div class="container">
+      <p class="hero__eyebrow">Katalog</p>
+      <h1 class="page-header__title">Semua perlengkapan, satu jalur</h1>
+      <p class="hero__subtitle">Temukan gear yang tepat untuk setiap medan dan musim.</p>
+    </div>
+  </section>
+
+  <!-- ============ KATALOG ============ -->
+  <section class="section catalog">
+    <div class="container catalog__layout">
+
+      <!-- Sidebar Filter -->
+      <aside class="filters" id="filters">
+        <div class="filters__block">
+          <label for="searchInput" class="filters__label">Cari produk</label>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            <input type="search" id="searchInput" placeholder="Cari nama produk...">
+          </div>
+        </div>
+
+        <div class="filters__block">
+          <span class="filters__label">Kategori</span>
+          <div class="filters__options" id="categoryFilters">
+            <label class="filter-pill"><input type="radio" name="kategori" value="semua" checked><span>Semua</span></label>
+            <label class="filter-pill"><input type="radio" name="kategori" value="tenda"><span>Tenda &amp; Shelter</span></label>
+            <label class="filter-pill"><input type="radio" name="kategori" value="tas"><span>Tas &amp; Carrier</span></label>
+            <label class="filter-pill"><input type="radio" name="kategori" value="tidur"><span>Sleeping Gear</span></label>
+            <label class="filter-pill"><input type="radio" name="kategori" value="pakaian"><span>Pakaian Outdoor</span></label>
+            <label class="filter-pill"><input type="radio" name="kategori" value="peralatan"><span>Peralatan</span></label>
+            <label class="filter-pill"><input type="radio" name="kategori" value="memasak"><span>Memasak &amp; Logistik</span></label>
+          </div>
+        </div>
+
+        <div class="filters__block">
+          <span class="filters__label">Rentang Harga: <span id="priceRangeLabel">Semua</span></span>
+          <input type="range" id="priceRange" min="0" max="3000000" step="50000" value="3000000">
+          <div class="filters__price-minmax">
+            <span>Rp0</span><span>Rp3.000.000+</span>
+          </div>
+        </div>
+
+        <div class="filters__block">
+          <span class="filters__label">Urutkan</span>
+          <select id="sortSelect" class="filters__select">
+            <option value="default">Rekomendasi</option>
+            <option value="price-asc">Harga: Rendah ke Tinggi</option>
+            <option value="price-desc">Harga: Tinggi ke Rendah</option>
+            <option value="name-asc">Nama: A-Z</option>
+          </select>
+        </div>
+
+        <button class="btn btn--ghost filters__reset" id="resetFilters">Reset Filter</button>
+      </aside>
+
+      <!-- Grid Produk -->
+      <div class="catalog__main">
+        <div class="catalog__bar">
+          <p id="resultCount" class="catalog__count">Menampilkan semua produk</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="catalog__empty" id="emptyState" hidden>Tidak ada produk yang cocok dengan filter ini. Coba ubah pencarian atau kategori.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ MODAL DETAIL PRODUK ============ -->
+  <div class="modal-overlay" id="productModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="modalClose" aria-label="Tutup detail produk">&times;</button>
+      <div class="modal__body" id="modalBody">
+        <!-- Diisi oleh JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="navbar__brand-text">Langkah Senja</span>
+        <p>Outdoor gear untuk setiap jejak perjalananmu. Berbasis di Bandung, melayani seluruh Indonesia.</p>
+        <div class="footer__social" aria-label="Media sosial">
+          <a href="#" aria-label="Instagram Langkah Senja">IG</a>
+          <a href="#" aria-label="TikTok Langkah Senja">TT</a>
+          <a href="#" aria-label="YouTube Langkah Senja">YT</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Belanja</h4>
+        <a href="katalog.html">Semua Produk</a>
+        <a href="katalog.html?kategori=tenda">Tenda &amp; Shelter</a>
+        <a href="katalog.html?kategori=tas">Tas &amp; Carrier</a>
+        <a href="checkout.html">Keranjang</a>
+      </div>
+      <div class="footer__col">
+        <h4>Perusahaan</h4>
+        <a href="docs/BUSINESS_OVERVIEW.md">Business Overview</a>
+        <a href="#">Tentang Kami</a>
+        <a href="#">Karier</a>
+        <a href="#">Hubungi Kami</a>
+      </div>
+      <div class="footer__col">
+        <h4>Bantuan</h4>
+        <a href="#">Cara Pemesanan</a>
+        <a href="#">Pengiriman &amp; Retur</a>
+        <a href="#">Kebijakan Privasi</a>
+        <a href="#">Syarat &amp; Ketentuan</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Langkah Senja. Seluruh hak cipta dilindungi.</p>
+      <p>Dibuat dengan HTML, CSS &amp; JavaScript murni.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/product-icons.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
